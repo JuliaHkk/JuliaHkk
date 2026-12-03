@@ -21,7 +21,7 @@ Sobre meu Git:
 
 Este perfil é um espaço onde compartilho meus exercícios, projetos e aprendizados durante minha formação em Desenvolvimento de Sistemas.
 
-Cada repositório representa um pouco do que estou aprendendo e desenvolvendo ao longo dessa trajetória.
+Cada repositório representa um pouco do que estou aprendendo e desenvolvendo.
 
 <!--
 **JuliaHkk/JuliaHkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
